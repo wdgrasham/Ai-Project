@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FixMyDay</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>FixMyDay</h1>
+        <p class="tagline">Simple solutions for life's everyday challenges</p>
+
+        <div class="buttons-grid">
+            <div class="service-card" data-service="insurance">
+                <button class="service-btn">Fight My Insurance</button>
+                <p class="description">Upload your bill. Get a ready-to-send letter in 30 seconds.</p>
+            </div>
+
+            <div class="service-card" data-service="case">
+                <button class="service-btn">Do I Have A Case?</button>
+                <p class="description">Talk 30 minutes. I'll tell you if you've got a shot.</p>
+            </div>
+
+            <div class="service-card" data-service="car">
+                <button class="service-btn">The Car Stalker</button>
+                <p class="description">Tell me the car. I'll hunt it nationwide—text you when it appears.</p>
+            </div>
+
+            <div class="service-card" data-service="storm">
+                <button class="service-btn">Storm Scout</button>
+                <p class="description">Hail hit? Send roof pics. I'll say if it's worth filing—no insurance ping.</p>
+            </div>
+
+            <div class="service-card" data-service="donation">
+                <button class="service-btn">Donation Scanner</button>
+                <p class="description">Film your closet. I'll list everything, give tax-ready values.</p>
+            </div>
+
+            <div class="service-card" data-service="bill">
+                <button class="service-btn">Bill Decoder</button>
+                <p class="description">Upload power bill. Real cost + cheaper plans—no spam.</p>
+            </div>
+
+            <div class="service-card" data-service="lease">
+                <button class="service-btn">Break My Lease</button>
+                <p class="description">Upload lease. Get a legal-sounding exit letter—mold, bugs, whatever.</p>
+            </div>
+
+            <div class="service-card" data-service="debt">
+                <button class="service-btn">Cease Debt Calls</button>
+                <p class="description">Give me the number. I'll send a cease-and-desist they can't ignore.</p>
+            </div>
+
+            <div class="service-card" data-service="vin">
+                <button class="service-btn">VIN History Blitz</button>
+                <p class="description">Ten bucks, unlimited checks in 24 hours. No more surprises.</p>
+            </div>
+
+            <div class="service-card" data-service="homeowners">
+                <button class="service-btn">Homeowners Insurance Spy</button>
+                <p class="description">Upload bill. I'll find cheaper coverage—without giving your number.</p>
+            </div>
+
+            <div class="service-card" data-service="identity">
+                <button class="service-btn">Identity Theft Red-Flag</button>
+                <p class="description">Weird charge? Breach alert? I'll scan and tell you what to freeze.</p>
+            </div>
+
+            <div class="service-card" data-service="repair">
+                <button class="service-btn">Home Repair Quote Checker</button>
+                <p class="description">Roof, fence, windows—tell me size. I'll give real prices, no BS.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        FixMyDay &copy; 2026
+    </footer>
+
+    <!-- Modal Pop-up -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 id="modal-title">Service Request</h2>
+            <form id="service-form">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="problem">Problem</label>
+                    <textarea id="problem" name="problem" rows="4" required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="file">Upload File (if needed)</label>
+                    <input type="file" id="file" name="file">
+                </div>
+
+                <button type="submit" class="submit-btn">Submit</button>
+            </form>
+
+            <div id="processing" class="processing hidden">
+                <p>Processing...</p>
+            </div>
+
+            <div id="success" class="success hidden">
+                <p>Got it. Answer in 2 minutes.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
